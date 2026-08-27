@@ -1,24 +1,41 @@
 # Refund
 
-Refund é uma aplicação web simples para cadastro e controle de solicitações de reembolso. O projeto permite adicionar despesas, selecionar categorias, informar valores, visualizar a lista de solicitações e acompanhar o total acumulado.
+Aplicação web para cadastro e gerenciamento de solicitações de reembolso, desenvolvida com **HTML, CSS e JavaScript**.
+
+## Preview
+
+![Preview do Refund](https://image.thum.io/get/width/1200/https://albcarlosrodrigues.github.io/Refund/)
 
 ## Sobre o projeto
 
-A aplicação foi desenvolvida com HTML, CSS e JavaScript puro, sem uso de frameworks ou bibliotecas externas de JavaScript. O objetivo principal é praticar manipulação do DOM, eventos de formulário, criação dinâmica de elementos, formatação de valores monetários e atualização de dados na interface.
+O **Refund** é uma aplicação web criada para registrar despesas e organizar solicitações de reembolso.
 
-Na tela principal, o usuário pode preencher os dados de uma despesa, adicionar a solicitação à lista e remover itens quando necessário. O total e a quantidade de despesas são atualizados automaticamente conforme os itens são adicionados ou removidos.
+O usuário pode informar o nome da despesa, selecionar uma categoria e adicionar o valor gasto. As despesas cadastradas são exibidas em uma lista, com atualização automática da quantidade de itens e do valor total solicitado.
+
+O projeto foi desenvolvido com foco na prática de JavaScript, manipulação do DOM, eventos, formulários e atualização dinâmica da interface.
 
 ## Funcionalidades
 
-- Cadastro de despesas para reembolso
-- Campo para nome da despesa
-- Seleção de categoria
-- Formatação automática do valor em Real Brasileiro
-- Adição dinâmica de despesas na lista
-- Exibição da quantidade total de solicitações
+- Cadastro de despesas
+- Seleção da categoria da despesa
+- Registro do valor gasto
+- Formatação automática de valores em Real Brasileiro
+- Listagem das despesas cadastradas
+- Exibição da quantidade de despesas
 - Cálculo automático do valor total
-- Remoção de despesas cadastradas
-- Layout responsivo para diferentes tamanhos de tela
+- Remoção de despesas da lista
+- Atualização dinâmica dos totais
+- Interface responsiva
+
+## Categorias disponíveis
+
+As despesas podem ser organizadas em categorias como:
+
+- Alimentação
+- Hospedagem
+- Serviços
+- Transporte
+- Outros
 
 ## Tecnologias utilizadas
 
@@ -26,12 +43,77 @@ Na tela principal, o usuário pode preencher os dados de uma despesa, adicionar 
 - CSS3
 - JavaScript
 - Google Fonts
+- Git
+- GitHub
+- GitHub Pages
 
 ## Estrutura do projeto
 
-```bash
+```text
 Refund/
+│
 ├── img/
+│   ├── ícones das categorias
+│   ├── remove.svg
+│   └── demais assets
+│
 ├── index.html
 ├── scripts.js
-└── styles.css
+├── styles.css
+└── README.md
+```
+
+## Conceitos praticados
+
+Durante o desenvolvimento deste projeto foram trabalhados conceitos como:
+
+- HTML semântico
+- Formulários
+- Inputs e selects
+- Eventos em JavaScript
+- Manipulação do DOM
+- Criação dinâmica de elementos HTML
+- Objetos JavaScript
+- Formatação de moeda
+- Validação de dados
+- Cálculo de valores
+- Responsividade com Media Queries
+- Manipulação de listas
+- Remoção dinâmica de elementos
+
+## Como executar
+
+Clone o repositório:
+
+```bash
+git clone https://github.com/albCarlosRodrigues/Refund.git
+```
+
+Entre na pasta:
+
+```bash
+cd Refund
+```
+
+Depois abra o arquivo:
+
+```text
+index.html
+```
+
+diretamente no navegador.
+
+Também é possível utilizar a extensão **Live Server** no Visual Studio Code.
+
+## Acessar o projeto
+
+Depois de habilitar o GitHub Pages, o projeto poderá ser acessado em:
+
+https://albcarlosrodrigues.github.io/Refund/
+
+## Autor
+
+Desenvolvido por **Carlos Alberto**.
+
+GitHub:  
+https://github.com/albCarlosRodrigues
